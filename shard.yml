@@ -1,0 +1,10 @@
+name: ara3992
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Legacy Habits Coach — hands-on coach for family wealth & inheritance with weekly challenges and progress tracking (ARA 3992, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3992:
+    main: src/main.cr
